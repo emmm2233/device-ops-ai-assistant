@@ -1,0 +1,161 @@
+{
+  "schema": "mainarea.manifest/v1",
+  "id": "20261201-device-ops-ai-assistant",
+  "title": "设备运维 AI 助手（W1–W6：工具层 / Agent / 混合检索 / 成本审计 / 评测 / 演示）",
+  "state": "active",
+  "created_at": "2026-12-01T20:58:00+08:00",
+  "updated_at": "2026-12-24T22:46:00+08:00",
+  "archived_at": null,
+  "owner_agent": "lead",
+  "inputs": [
+    {
+      "path": "<internal>/cn-device-ops-assistant-plan-v1-20261201.md",
+      "note": "开发清单（6 周排期与工具契约来源；内部文档，不入仓库）"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "sql/schema-mysql.sql",
+      "kind": "sql",
+      "bytes": 7352,
+      "sha256": "f85cd8e3426fd2b57f2fdec744844bf4bf1d5baec5a3c5c08b5fe36aa8f6a9eb",
+      "reusable": true,
+      "promote_to": null
+    },
+    {
+      "path": "app/db.py",
+      "kind": "code",
+      "bytes": 25369,
+      "sha256": "181034aaa7820a453a742911d32d0613bb933b0f11fde4090d9ecf9cf21c7d3c",
+      "reusable": true,
+      "promote_to": null
+    },
+    {
+      "path": "app/tools.py",
+      "kind": "code",
+      "bytes": 15251,
+      "sha256": "94c0ffbaa887934f94020e462428f23e6efc6bbb118d0778c7d5d46d19ef7e85",
+      "reusable": true,
+      "promote_to": null
+    },
+    {
+      "path": "app/llm.py",
+      "kind": "code",
+      "bytes": 3443,
+      "sha256": "dcbff590a9fd3a0c5bc89abbc9fb6ddbdfd0a1a1429b5f288f2ab7b82b4e15d8",
+      "reusable": true,
+      "promote_to": null
+    },
+    {
+      "path": "app/agent.py",
+      "kind": "code",
+      "bytes": 9619,
+      "sha256": "fd49f9944181f88e2d15fcf9df51682e8652f44c50ece6a6710f1ae93be8854f",
+      "reusable": true,
+      "promote_to": null
+    },
+    {
+      "path": "app/retrieval.py",
+      "kind": "code",
+      "bytes": 8734,
+      "sha256": "7968129b4c08be81227f6398118d7ab329d2b396f57fff307f8e635001dad854",
+      "reusable": true,
+      "promote_to": null
+    },
+    {
+      "path": "app/audit.py",
+      "kind": "code",
+      "bytes": 6271,
+      "sha256": "0fcecf6f212210368ec4ad496d5684d4189c96e4ccf706742fe4792cc668411a",
+      "reusable": true,
+      "promote_to": null
+    },
+    {
+      "path": "app/eval50.py",
+      "kind": "code",
+      "bytes": 11879,
+      "sha256": "d8859ceaf4b602326983160e3a1218bebc6c5842e4136b89e3d9a66d462059b1",
+      "reusable": true,
+      "promote_to": null
+    },
+    {
+      "path": "app/web.py",
+      "kind": "code",
+      "bytes": 8244,
+      "sha256": "81c6c3449dd40a6a2e5943a8ac5439a3bbbcbd3d178dea3a6e46248210c05a96",
+      "reusable": true,
+      "promote_to": null
+    },
+    {
+      "path": "app/smoke.py",
+      "kind": "code",
+      "bytes": 4059,
+      "sha256": "e391306ddbcccae10d41e964ad834914072d65dd5932816fe8ba2609ddfb7bc9",
+      "reusable": true,
+      "promote_to": null
+    },
+    {
+      "path": "README.md",
+      "kind": "doc",
+      "bytes": 11053,
+      "sha256": "ea364d05c9b19155a58ee8db63c87605678adf8f796bab4a8cb444bcb99991c2",
+      "reusable": true,
+      "promote_to": null
+    },
+    {
+      "path": "Dockerfile",
+      "kind": "deploy",
+      "bytes": 769,
+      "sha256": "8b511a10c4774058c1419a4e8a63f3552e264311da185b77058a4acf978c8784",
+      "reusable": true,
+      "promote_to": null
+    },
+    {
+      "path": ".dockerignore",
+      "kind": "deploy",
+      "bytes": 92,
+      "sha256": "cfa71f68469d4545aa5b3aa2911ec9e84cb6590ee217ddd98e71efc829aba3e4",
+      "reusable": true,
+      "promote_to": null
+    },
+    {
+      "path": "run-demo.ps1",
+      "kind": "deploy",
+      "bytes": 627,
+      "sha256": "631035277fbfcdb8b88d6235cb8db55408988b9495ab53cb543aa91abbf25acf",
+      "reusable": true,
+      "promote_to": null
+    },
+    {
+      "path": ".gitignore",
+      "kind": "meta",
+      "bytes": 33,
+      "sha256": "58ac459293865ae10ca3ba8340e3af42b3e7d2a343208e0e6e99a1e730679620",
+      "reusable": true,
+      "promote_to": null
+    }
+    ,
+    {
+      "path": "output/cn-compliance-report-v1-20261224.md",
+      "kind": "doc",
+      "bytes": 4298,
+      "sha256": "3efe4beefd34193a2ae086b5b3f2d54f37f80222e2c5cfa92367b3356b8284cb",
+      "reusable": true,
+      "promote_to": null
+    }
+  ],
+  "external_effects": [
+    {
+      "kind": "api",
+      "target": "api.deepseek.com",
+      "note": "W2/W5 真调用 + 2026-12-24 合规链复跑，累计约 ¥0.2"
+    },
+    {
+      "kind": "file",
+      "target": "<local-secrets-dir>/key-file.txt",
+      "note": "临时 key，运行时经 env（DEEPSEEK_KEY_FILE）读取，未写入任何产物"
+    }
+  ],
+  "reproduce": "python -m app.db init --force ; python -m app.smoke ; python -m app.eval50",
+  "next_action": "GitHub 已公开（output/cn-compliance-report-v1-20261224.md 有仓库链接与视频脚本）；遗留：录 3 分钟演示视频 + 可选增强（真实语料 / embedding / MySQL / Docker 验证）"
+}

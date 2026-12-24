@@ -1,0 +1,44 @@
+{
+  "queries": 18,
+  "results": [
+    {
+      "strategy": "整串 LIKE（v1）",
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "mrr": 0.0
+    },
+    {
+      "strategy": "词面计数（v2）",
+      "hit@1": 0.778,
+      "hit@3": 1.0,
+      "mrr": 0.87
+    },
+    {
+      "strategy": "BM25",
+      "hit@1": 0.833,
+      "hit@3": 1.0,
+      "mrr": 0.917
+    },
+    {
+      "strategy": "字符 2-gram 余弦",
+      "hit@1": 0.833,
+      "hit@3": 1.0,
+      "mrr": 0.907
+    },
+    {
+      "strategy": "覆盖率（IDF 加权）",
+      "hit@1": 0.722,
+      "hit@3": 1.0,
+      "mrr": 0.852
+    },
+    {
+      "strategy": "混合 w=(0.55,0.35,0.10)",
+      "hit@1": 0.778,
+      "hit@3": 1.0,
+      "mrr": 0.88
+    }
+  ],
+  "refuse_ok": "3/3",
+  "normal_pass": "18/18",
+  "min_score": 0.22
+}
